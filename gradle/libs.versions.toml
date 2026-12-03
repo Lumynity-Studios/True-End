@@ -1,0 +1,30 @@
+[versions]
+minecraft = "1.20.1"
+parchment = "2023.09.03"
+
+# https://github.com/RelativityMC/neo-loom
+neo_loom = "1.19-SNAPSHOT"
+# https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html
+forge = "47.4.29"
+
+# https://maven.su5ed.dev/#/releases/dev/su5ed/sinytra/fabric-api/fabric-api
+fabric_api = "0.92.6+1.11.15+1.20.1"
+# https://modrinth.com/mod/kotlin-lang-forge/versions?g=1.20.1
+kotlin = "2.20.1-k2.5.0-2.0+forge"
+
+# https://github.com/modmuss50/mod-publish-plugin
+publish = "2.2.1"
+
+# https://github.com/LlamaLad7/MixinExtras/releases
+mixinextras = "0.5.5"
+# https://github.com/Bawnorton/MixinSquared/releases
+mixinsquared = "0.3.9"
+
+[libraries]
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+fabric_api = { module = "dev.su5ed.sinytra.fabric-api:fabric-api", version.ref = "fabric_api" }
+kotlinforge = { module = "dev.nyon:KotlinLangForge", version.ref = "kotlin" }
+
+[plugins]
+neo_loom = { id = "org.relativitymc.neo-loom-remap", version.ref = "neo_loom" }
+publish = { id = "me.modmuss50.mod-publish-plugin", version.ref = "publish" }

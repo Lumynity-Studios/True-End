@@ -1,0 +1,22 @@
+package net.lumynitystudios.trueend.content.mechanics.logic;
+
+import net.lumynitystudios.trueend.core.registries.to_port.Dimensions;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.Level;
+import net.minecraftforge.event.entity.player.PlayerEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+
+@Mod.EventBusSubscriber
+public class FoodLvlReset {
+    @SubscribeEvent
+    public static void onChangeDimension(PlayerEvent.PlayerChangedDimensionEvent event) {
+        Player player = event.getEntity();
+        if (player.level().isClientSide) return;
+
+        if (event.getFrom() == Dimensions.BTD && event.getTo() == Level.OVERWORLD) {
+            player.getFoodData().setFoodLevel(20);
+            player.getFoodData().setSaturation(10.0f);
+        }
+    }
+}

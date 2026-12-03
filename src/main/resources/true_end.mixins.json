@@ -4,8 +4,8 @@
   "compatibilityLevel": "JAVA_17",
   "minVersion": "0.8",
   "mixins": [
-    "Farlands",
-    "SheepGrassEating"
+    "net.lumynitystudios.trueend.mixin.Farlands",
+    "net.lumynitystudios.trueend.mixin.SheepGrassEating"
   ],
   "refmap": "true_end.refmap.json",
   "injectors": {
